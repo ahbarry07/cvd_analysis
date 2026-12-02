@@ -1,0 +1,13 @@
+------------------------------------------- Used Dataset ----------------------------------------
+
+dataset_ihme_1: https://vizhub.healthdata.org/gbd-results/result/1cca9aa4fc03ab173ddd08c9c2c6d2bf
+
+dataset_ihme_2: https://vizhub.healthdata.org/gbd-results/result/512c92790844f8accc7e096fe6c8a1bd
+
+geospatial_dataset: https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/countries
+
+euro_stat_dataset: https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hc__custom_24209169/default/table
+
+
+
+
