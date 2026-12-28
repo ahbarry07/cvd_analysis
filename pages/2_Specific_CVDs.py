@@ -26,7 +26,7 @@ spec_cvd_df = get_spec_cvd_cache_data()
 # available filter
 measures = spec_cvd_df['measure_name'].unique()
 years = sorted(spec_cvd_df['year'].unique())
-group_ages = sorted(spec_cvd_df['age_name'].unique(), reverse=True)
+group_ages = sorted(spec_cvd_df['age_name'].unique(), reverse=False)
 group_ages.remove("Age-standardized")
 
 # build sidebar filter
